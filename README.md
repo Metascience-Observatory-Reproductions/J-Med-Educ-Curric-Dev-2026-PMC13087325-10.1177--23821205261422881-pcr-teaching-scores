@@ -12,6 +12,10 @@
 Jing Zhang, Qiaoyun Chu. "A Four-Step Micro-Research Closed-Loop Model via Online Spreadsheets for Molecular Biology Experimental Teaching: A Polymerase Chain Reaction (PCR) Case Study". *Journal of Medical Education and Curricular Development*, 2026, volume 13, article 23821205261422881.
 DOI: [10.1177/23821205261422881](https://doi.org/10.1177/23821205261422881) · Europe PMC: [PMC13087325](https://europepmc.org/article/PMC/PMC13087325)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The workbook `sj-xlsx-2-mde-10.1177_23821205261422881.xlsx` has one sheet with 33 rows: `Student_ID` (E01–E17 Experimental, C01–C16 Control), `Group`, `Theoretical_Score` (one decimal) and `Self_Confidence` (two decimals). `J-Med-Educ-Curric-Dev-2026-PMC13087325-10.1177--23821205261422881-pcr-teaching-scores.csv` is a transcription of it.
@@ -157,7 +161,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "This study was supported by the 2025 Annual Higher Education Scientific Research Planning Project of the China Association of Higher Education (25KC0306)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
